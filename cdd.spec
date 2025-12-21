@@ -16,6 +16,11 @@ Patch0:         %{name}-sagemath.patch
 # call functions in both.
 Patch1:         %{name}-polymake.patch
 
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	libtool
 BuildRequires:	gmp-devel
 BuildRequires:	texlive
