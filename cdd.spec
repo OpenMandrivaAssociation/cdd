@@ -1,6 +1,6 @@
 Name:		cdd
 Version:	094g
-Release:	3
+Release:	4
 Summary:	A library for generating all vertices in convex polyhedrons
 Group:		Sciences/Mathematics
 License:	GPLv2+
@@ -68,8 +68,8 @@ Include files for cddlib.
 
 %prep
 %setup -q -n cddlib-%{version}
-%patch0 -p1
-%patch1 -p1
+%patch 0 -p1
+%patch 1 -p1
 
 # Regenerate Makefile.in files due to patched Makefile.am files
 autoreconf -ifs
